@@ -1,0 +1,5 @@
+system-health-checker/reports/
+backup-system/backups/
+backup-system/restore-test/
+backup-system/cron-test.log
+backup-system/cron.log
